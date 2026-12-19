@@ -51,7 +51,6 @@ Modeled after [Self-Contained Directory Structure for Deep Learning Models](http
 
 `AGENTS.md` should contain the following:
 
-- Project goal
 - Optimization objective
 - Definitions
 - Directory structure
